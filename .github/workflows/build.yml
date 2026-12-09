@@ -13,7 +13,7 @@ jobs:
       - name: compile
         shell: cmd
         run: |
-          cl /nologo /std:c++20 /O2 /EHsc /MT /DNDEBUG /I vendor\imgui /I vendor\imgui\backends src\main.cpp vendor\imgui\imgui.cpp vendor\imgui\imgui_draw.cpp vendor\imgui\imgui_tables.cpp vendor\imgui\imgui_widgets.cpp vendor\imgui\backends\imgui_impl_win32.cpp vendor\imgui\backends\imgui_impl_dx11.cpp /Fe:robrun.exe /link d3d11.lib dxgi.lib dwmapi.lib psapi.lib user32.lib gdi32.lib shell32.lib ole32.lib
+          cl /nologo /std:c++20 /O2 /EHsc /MT /DNDEBUG /I vendor\imgui /I vendor\imgui\backends src\main.cpp vendor\imgui\imgui.cpp vendor\imgui\imgui_draw.cpp vendor\imgui\imgui_tables.cpp vendor\imgui\imgui_widgets.cpp vendor\imgui\backends\imgui_impl_win32.cpp vendor\imgui\backends\imgui_impl_dx11.cpp /Fe:robrun.exe /link d3d11.lib dxgi.lib dwmapi.lib psapi.lib user32.lib gdi32.lib shell32.lib ole32.lib /SUBSYSTEM:WINDOWS
       - uses: actions/upload-artifact@v4
         with:
           name: robrun
