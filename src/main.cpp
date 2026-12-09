@@ -1,5 +1,7 @@
 // ROB RUN external — ESP + aimbot + aimlock + silent aim
 // Unity 6000.3.x / IL2CPP / x64. Tylko RPM/WPM, zero wstrzykiwania.
+#define NOMINMAX
+#define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include <dwmapi.h>
 #include <d3d11.h>
