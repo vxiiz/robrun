@@ -7,6 +7,7 @@
 #include <psapi.h>
 #include <cmath>
 #include <cstdio>
+#include <cstdlib>
 #include <string>
 #include <vector>
 #include <thread>
